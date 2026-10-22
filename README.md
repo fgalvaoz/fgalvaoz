@@ -1,16 +1,19 @@
-## Hi there 👋
+Analista de Dados, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor de aplicações com foco em dados, Python e SQL.
 
-<!--
-**fgalvaoz/fgalvaoz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho interesse em análise e tratamento de dados, modelagem de banco de dados, consultas SQL, automação com Python, visualização de dados e construção de aplicações orientadas a dados.
 
-Here are some ideas to get you started:
+💻 Tecnologias e ferramentas
+Linguagens
+<p> <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/> </p>
+Bancos de dados
+<p> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL"/> </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+SQL · Modelagem relacional · Consultas e joins · Agregações
+
+Análise e manipulação de dados
+<p> <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python"/> <img height="48" src="https://cdn.simpleicons.org/pandas/150458" alt="Pandas"/> <img height="48" src="https://cdn.simpleicons.org/numpy/013243" alt="NumPy"/> </p>
+
+Pandas · NumPy · Matplotlib · Limpeza e tratamento de dados · Análise exploratória
+
+Versionamento e colaboração
+<p> <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub"/> </p>
